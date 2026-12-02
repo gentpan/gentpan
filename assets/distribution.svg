@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 306" role="img" aria-labelledby="title desc">
-<title id="title">Languages and commit rhythm</title><desc id="desc">Repository primary languages: TypeScript 12, PHP 9, Python 4, JavaScript 5, Swift 5, CSS 1, Go 5, Ruby 1, Rust 1. Commit rhythm in UTC: 🌞 Morning 446, 🌆 Daytime 940, 🌃 Evening 1051, 🌙 Night 361</desc>
+<title id="title">Languages and commit rhythm</title><desc id="desc">Repository primary languages: TypeScript 12, PHP 9, Python 4, JavaScript 5, Swift 5, CSS 1, Go 5, Ruby 1, Rust 1. Commit rhythm in UTC: 🌞 Morning 446, 🌆 Daytime 940, 🌃 Evening 1055, 🌙 Night 361</desc>
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;fill:#334155}.muted{fill:#738196}.rule{fill:none;stroke:#d8dee4}.bartrack{fill:#e5eaf0}@media(prefers-color-scheme:dark){text{fill:#e1e8f0}.muted{fill:#93a4b8}.rule{stroke:#30363d}.bartrack{fill:#2b3645}}</style>
 <path class="rule" d="M0 1H1080M0 305H1080M540 22V282"/>
 <text x="0" y="34" font-size="13" font-weight="700" letter-spacing="2">LANGUAGES</text>
@@ -57,19 +57,19 @@
 <text x="570" y="90" font-size="12" >MORNING</text>
 <text x="1080" y="90" font-size="12" text-anchor="end" class="muted">446 / 15.9%</text>
 <rect class="bartrack" x="570" y="101" width="510" height="6"/>
-<rect x="570" y="101" width="81.294" height="6" fill="#9CBFCB"/>
+<rect x="570" y="101" width="81.178" height="6" fill="#9CBFCB"/>
 <text x="570" y="138" font-size="12" >DAYTIME</text>
-<text x="1080" y="138" font-size="12" text-anchor="end" class="muted">940 / 33.6%</text>
+<text x="1080" y="138" font-size="12" text-anchor="end" class="muted">940 / 33.5%</text>
 <rect class="bartrack" x="570" y="149" width="510" height="6"/>
-<rect x="570" y="149" width="171.337" height="6" fill="#83B0C3"/>
+<rect x="570" y="149" width="171.092" height="6" fill="#83B0C3"/>
 <text x="570" y="186" font-size="12" >EVENING</text>
-<text x="1080" y="186" font-size="12" text-anchor="end" class="muted">1,051 / 37.6%</text>
+<text x="1080" y="186" font-size="12" text-anchor="end" class="muted">1,055 / 37.7%</text>
 <rect class="bartrack" x="570" y="197" width="510" height="6"/>
-<rect x="570" y="197" width="191.569" height="6" fill="#5486B8"/>
+<rect x="570" y="197" width="192.024" height="6" fill="#5486B8"/>
 <text x="570" y="234" font-size="12" >NIGHT</text>
 <text x="1080" y="234" font-size="12" text-anchor="end" class="muted">361 / 12.9%</text>
 <rect class="bartrack" x="570" y="245" width="510" height="6"/>
-<rect x="570" y="245" width="65.801" height="6" fill="#8D85B3"/>
+<rect x="570" y="245" width="65.707" height="6" fill="#8D85B3"/>
 <text x="0" y="292" font-size="10" class="muted">EXCLUDES FORKS AND REPOSITORIES WITHOUT A LANGUAGE</text>
 <text x="570" y="292" font-size="10" class="muted">06–12 / 12–18 / 18–24 / 00–06 · DEFAULT BRANCHES</text>
 </svg>
